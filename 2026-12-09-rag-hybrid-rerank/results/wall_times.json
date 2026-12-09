@@ -1,0 +1,6 @@
+{
+ "retrieve_scifact": 73,
+ "retrieve_nfcorpus": 62,
+ "rerank_scifact_minilm": 19957,
+ "rerank_nfcorpus_minilm": 57914
+}

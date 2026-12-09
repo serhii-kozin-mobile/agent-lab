@@ -1,0 +1,21 @@
+scifact: n=300, systems=10, independent nDCG@10 recompute max |diff| so far = 0.00e+00
+  seed-12345 paired CI rrf - dense: +0.0115 [-0.0105, +0.0337]
+  seed-12345 paired CI rrf+ms-marco-MiniLM-L-6-v2@100 - rrf: -0.0373 [-0.0664, -0.0092]
+  seed-12345 paired CI rrf+ms-marco-MiniLM-L-6-v2@50 - rrf+ms-marco-MiniLM-L-6-v2@100: +0.0097 [+0.0036, +0.0166]
+  seed-12345 paired CI bm25+ms-marco-MiniLM-L-6-v2@100 - bm25: +0.0089 [-0.0200, +0.0376]
+  queries where hybrid RRF nDCG@10 == 1: 169 / 300
+  timed rerank passes total 2232 s; extra pairs 20929 ~989 s at the p50 per-pair rate (47.3 ms); step wall time 19957 s; unexplained ~16736 s
+  rrf_top50: n=300 p50 2358 p95 2679 max 13833 mean 2450 ms; share >2x p50: 0.7%
+  rrf_top100: n=300 p50 4726 p95 5656 max 24296 mean 4989 ms; share >2x p50: 1.0%
+  loadavg start [3.05322265625, 2.00244140625, 1.30517578125] end [4.53955078125, 4.5322265625, 4.53564453125]
+nfcorpus: n=323, systems=10, independent nDCG@10 recompute max |diff| so far = 0.00e+00
+  seed-12345 paired CI rrf - dense: +0.0177 [+0.0042, +0.0314]
+  seed-12345 paired CI rrf+ms-marco-MiniLM-L-6-v2@100 - rrf: -0.0091 [-0.0237, +0.0051]
+  seed-12345 paired CI rrf+ms-marco-MiniLM-L-6-v2@50 - rrf+ms-marco-MiniLM-L-6-v2@100: +0.0044 [+0.0016, +0.0075]
+  seed-12345 paired CI bm25+ms-marco-MiniLM-L-6-v2@100 - bm25: +0.0319 [+0.0184, +0.0465]
+  queries where hybrid RRF nDCG@10 == 1: 20 / 323
+  timed rerank passes total 3167 s; extra pairs 14772 ~746 s at the p50 per-pair rate (50.5 ms); step wall time 57914 s; unexplained ~54000 s
+  rrf_top50: n=323 p50 2575 p95 5297 max 241011 mean 4083 ms; share >2x p50: 9.3%
+  rrf_top100: n=323 p50 5053 p95 6441 max 69438 mean 5722 ms; share >2x p50: 2.2%
+  loadavg start [4.53955078125, 4.5322265625, 4.53564453125] end [3.4833984375, 3.72607421875, 4.35205078125]
+OK: all nDCG@10 means match results.json

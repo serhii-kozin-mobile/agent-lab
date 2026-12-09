@@ -1,0 +1,10 @@
+data/
+.venv/
+__pycache__/
+# large raw outputs (regenerate with code/run_all.sh)
+results/runs/
+results/ce_scores/
+# review/internal working files, not for the public repo
+hc/
+review_bak/
+review_second_opinion/

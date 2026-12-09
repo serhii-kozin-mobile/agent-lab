@@ -1,0 +1,5 @@
+[scifact] bm25 index 0.67s
+[scifact] dense cache reused; sample 512 docs in 63.0s (8.1 docs/s); cache vs fresh cosine min 1.000000
+[scifact] test: 300 queries done
+[scifact] train: 809 queries done
+[scifact] peak RSS 1326 MB, load (3.20068359375, 1.75732421875, 1.1796875)

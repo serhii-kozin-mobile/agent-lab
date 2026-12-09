@@ -1,0 +1,5 @@
+[nfcorpus] bm25 index 0.47s
+[nfcorpus] dense cache reused; sample 512 docs in 57.5s (8.9 docs/s); cache vs fresh cosine min 1.000000
+[nfcorpus] test: 323 queries done
+[nfcorpus] dev: 324 queries done
+[nfcorpus] peak RSS 1298 MB, load (3.232421875, 2.01953125, 1.30712890625)
